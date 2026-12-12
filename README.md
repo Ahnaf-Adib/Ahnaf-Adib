@@ -9,6 +9,6 @@ turning code & circuits into interactive builds
 learn more about me here:
 
 [![portfolio](https://img.shields.io/badge/portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge)](https://linkedin.com/in/your-profile)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge)](https://www.linkedin.com/in/ahnafsiyam/)
 [![Credly](https://img.shields.io/badge/CREDLY-000000?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/ahnaf-siyam)
 
