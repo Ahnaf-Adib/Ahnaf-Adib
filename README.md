@@ -1,5 +1,5 @@
 building with python, html, computer vision & arduino  
-prospective engineering & cs undergrad
+turning code & circuits into interactive builds
 
 learn more about me here:
 
